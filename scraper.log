@@ -1,0 +1,624 @@
+2025-10-16 23:06:12,967 - INFO - Chrome driver started successfully
+2025-10-16 23:06:13,762 - INFO - Opened URL: https://www.nnnow.com/
+2025-10-16 23:06:14,784 - INFO - Search div found by CLASS_NAME
+2025-10-16 23:06:14,915 - INFO - Search input found by CLASS_NAME
+2025-10-16 23:06:14,915 - INFO - Sleeping 5 seconds to view main page
+2025-10-16 23:06:22,364 - INFO - Entered product 'shirts' and pressed Enter
+2025-10-16 23:06:22,377 - INFO - Search results page loaded successfully
+2025-10-16 23:06:22,378 - INFO - Sleeping 10 seconds to view results page
+2025-10-16 23:06:32,394 - INFO - Starting infinite scroll ...
+2025-10-16 23:06:32,428 - INFO - Product container found by CSS_SELECTOR
+2025-10-16 23:06:32,458 - INFO - Counter found inside container by CLASS_NAME
+2025-10-16 23:06:34,830 - INFO - Reached desired products: 72 (Target: 50)
+2025-10-16 23:06:34,830 - INFO - Scrolling complete. Total products loaded: 72
+2025-10-16 23:06:34,830 - INFO - Starting extraction of all product links.
+2025-10-16 23:06:34,864 - INFO - Product container found by CSS_SELECTOR
+2025-10-16 23:06:34,900 - INFO - Found 72 product cards by CLASS_NAME
+2025-10-16 23:06:38,230 - INFO - Total product cards found: 72
+2025-10-16 23:06:38,231 - INFO - Total links extracted: 72
+2025-10-16 23:06:38,231 - INFO - Unique links: 72
+2025-10-16 23:06:38,231 - INFO - Duplicate links: 0
+2025-10-16 23:06:38,233 - INFO - Links saved to JSON: product_links_shirts_20251016_230638.json
+2025-10-16 23:06:42,253 - INFO - Successfully extracted title: Solid Regular Fit Oxford Woven Shirt
+2025-10-16 23:06:42,453 - INFO - Successfully extracted details: 51% Organic Cotton, 49% Better Cotton Initiative, Machine wash, Button-down collar, Embroidered logo at chest, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Solid pattern, Oxford weave, Regular fit, Country Of Origin - Indonesia
+2025-10-16 23:06:42,574 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:06:42,630 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:06:42,679 - INFO - Successfully extracted material: 51% Organic Cotton, 49% Better Cotton Initiative
+2025-10-16 23:06:43,190 - INFO - Set main image link to: https://cdn14.nnnow.com/web-images/thumbnail/styles/LSR5FJF6U2B/1742386225359/1.jpg
+2025-10-16 23:06:43,191 - INFO - Found 6 additional images.
+2025-10-16 23:06:43,290 - INFO - Found discounted price: MRP='\u20b9 6319.00', Sale Price='\u20b9 5687.00'
+2025-10-16 23:06:43,425 - INFO - Found sizes: ['44', '36', '38', '40', '46', '42']
+2025-10-16 23:06:43,523 - INFO - Found colors: ['rgb(255, 255, 255)', 'rgb(255, 105, 180)', 'rgb(0, 0, 204)', 'rgb(255, 255, 255)', 'rgb(255, 105, 180)', 'rgb(0, 0, 204)']
+2025-10-16 23:06:43,524 - INFO - Inferred gender as: unisex
+2025-10-16 23:06:43,524 - INFO - Successfully created 36 variant options.
+2025-10-16 23:06:47,543 - INFO - Successfully extracted title: 1985 Flex Oxford Shirt
+2025-10-16 23:06:47,734 - INFO - Successfully extracted details: 97% Organic Cotton, 3% Elastane, Hand wash, Button-down collar, Logo at chest, Full button placket, Short sleeves, Curved hemline, Solid pattern, Oxford weave, Regular fit, Country Of Origin - Bangladesh
+2025-10-16 23:06:47,819 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:06:47,856 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:06:47,902 - INFO - Successfully extracted material: 97% Organic Cotton, 3% Elastane
+2025-10-16 23:06:48,221 - INFO - Set main image link to: https://cdn13.nnnow.com/web-images/thumbnail/styles/WOH1Y6ETFQ4/1716804041230/1.JPG
+2025-10-16 23:06:48,221 - INFO - Found 7 additional images.
+2025-10-16 23:06:48,296 - INFO - Found discounted price: MRP='\u20b9 5265.00', Sale Price='\u20b9 3999.00'
+2025-10-16 23:06:48,409 - INFO - Found sizes: ['38', '42', '40', '36', '46', '44']
+2025-10-16 23:06:48,440 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:06:48,440 - INFO - Inferred gender as: unisex
+2025-10-16 23:06:48,440 - INFO - Successfully created 12 variant options.
+2025-10-16 23:06:51,873 - INFO - Successfully extracted title: Printed Regular Fit Cotton Shirt
+2025-10-16 23:06:52,076 - INFO - Successfully extracted details: 100% Cotton, Hand wash, Spread collar, Embroidered logo at chest, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Geometric printed pattern, Plain weave, Regular fit, Country Of Origin - India
+2025-10-16 23:06:52,210 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:06:52,252 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:06:52,293 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:06:52,727 - INFO - Set main image link to: https://cdn18.nnnow.com/web-images/thumbnail/styles/TO5W6GPHAKF/1755085490998/1.jpg
+2025-10-16 23:06:52,727 - INFO - Found 5 additional images.
+2025-10-16 23:06:52,805 - INFO - Found discounted price: MRP='\u20b9 6319.00', Sale Price='\u20b9 5687.00'
+2025-10-16 23:06:52,890 - INFO - Found sizes: ['42', '44', '46', '38', '40']
+2025-10-16 23:06:52,927 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:06:52,928 - INFO - Inferred gender as: unisex
+2025-10-16 23:06:52,928 - INFO - Successfully created 10 variant options.
+2025-10-16 23:06:56,800 - INFO - Successfully extracted title: Men Colourblocked Cotton Shirt
+2025-10-16 23:06:57,022 - INFO - Successfully extracted details: 51% Organic Cotton, 49% Better Cotton Initiative, Machine Wash, Color: Shirt Blue / Allover, Closure: Button, Fit: Regular Fit, Neck: Button Down, Pattern: Solid, Closure: Button, Country Of Origin: Indonesia
+2025-10-16 23:06:57,142 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:06:57,187 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:06:57,237 - INFO - Successfully extracted material: 51% Organic Cotton, 49% Better Cotton Initiative
+2025-10-16 23:06:57,565 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/I88RKXPT3UI/1739530747206/1.jpg
+2025-10-16 23:06:57,565 - INFO - Found 6 additional images.
+2025-10-16 23:06:57,728 - INFO - Found discounted price: MRP='\u20b9 5265.00', Sale Price='\u20b9 3159.00'
+2025-10-16 23:06:57,857 - INFO - Found sizes: ['40', '46', '44', '38', '42']
+2025-10-16 23:06:57,883 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:06:57,884 - INFO - Inferred gender as: male
+2025-10-16 23:06:57,884 - INFO - Successfully created 10 variant options.
+2025-10-16 23:07:02,004 - INFO - Successfully extracted title: Printed Regular Fit Twill Woven Shirt
+2025-10-16 23:07:02,251 - INFO - Successfully extracted details: 93% Nylon, 7% Elastane, Machine wash, Spread collar, Embroidered logo at chest, Full button placket, Long sleeves with rounded cuffs, Curved hemline, All-over printed pattern, Twill weave, Regular fit, Country Of Origin - Indonesia
+2025-10-16 23:07:02,368 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:07:02,426 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:07:02,475 - INFO - Successfully extracted material: 93% Nylon, 7% Elastane
+2025-10-16 23:07:02,997 - INFO - Set main image link to: https://cdn00.nnnow.com/web-images/thumbnail/styles/70R6PB0BI2S/1743749293987/1.jpg
+2025-10-16 23:07:02,997 - INFO - Found 6 additional images.
+2025-10-16 23:07:03,090 - INFO - Found discounted price: MRP='\u20b9 5999.00', Sale Price='\u20b9 3599.00'
+2025-10-16 23:07:03,185 - INFO - Found sizes: ['44', '46', '42', '38', '40']
+2025-10-16 23:07:03,218 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:07:03,219 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:03,219 - INFO - Successfully created 10 variant options.
+2025-10-16 23:07:06,312 - INFO - Successfully extracted title: Colourblocked Relaxed Fit Cotton Shirt
+2025-10-16 23:07:06,519 - INFO - Successfully extracted details: 55% Regenerative Cotton, 45% Better Cotton Initiative, Hand wash, Button-down collar, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Solid pattern, Plain weave, Relaxed fit, Country Of Origin - Indonesia
+2025-10-16 23:07:06,700 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:07:06,746 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:07:06,807 - INFO - Successfully extracted material: 55% Regenerative Cotton, 45% Better Cotton Initiative
+2025-10-16 23:07:07,134 - INFO - Set main image link to: https://cdn01.nnnow.com/web-images/thumbnail/styles/987NG6LFUSX/1749806309946/1.jpg
+2025-10-16 23:07:07,134 - INFO - Found 6 additional images.
+2025-10-16 23:07:07,213 - INFO - Found discounted price: MRP='\u20b9 6319.00', Sale Price='\u20b9 5687.00'
+2025-10-16 23:07:07,342 - INFO - Found sizes: ['46', '44', '42', '40', '38', '36']
+2025-10-16 23:07:07,385 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:07:07,385 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:07,386 - INFO - Successfully created 12 variant options.
+2025-10-16 23:07:14,028 - INFO - Successfully extracted title: Regular Vertical Stripes Shirt
+2025-10-16 23:07:14,236 - INFO - Successfully extracted details: 100% Organic Cotton, Hand wash, Cutaway collar, Logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Vertical striped pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:14,344 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:07:14,391 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:07:14,435 - INFO - Successfully extracted material: 100% Organic Cotton
+2025-10-16 23:07:14,717 - INFO - Set main image link to: https://cdn15.nnnow.com/web-images/thumbnail/styles/1LV885K68KX/1721307210634/1.JPG
+2025-10-16 23:07:14,717 - INFO - Found 7 additional images.
+2025-10-16 23:07:14,791 - INFO - Found discounted price: MRP='\u20b9 4599.00', Sale Price='\u20b9 2299.00'
+2025-10-16 23:07:14,895 - INFO - Found sizes: []
+2025-10-16 23:07:14,921 - INFO - Found colors: ['rgb(255, 105, 180)', 'rgb(255, 105, 180)']
+2025-10-16 23:07:14,922 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:14,922 - INFO - Successfully created 0 variant options.
+2025-10-16 23:07:18,902 - INFO - Successfully extracted title: Regular Vertical Stripes Shirt
+2025-10-16 23:07:19,133 - INFO - Successfully extracted details: 100% Organic Cotton, Hand wash, Cutaway collar, Logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Vertical striped pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:19,236 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:07:19,289 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:07:19,342 - INFO - Successfully extracted material: 100% Organic Cotton
+2025-10-16 23:07:19,692 - INFO - Set main image link to: https://cdn04.nnnow.com/web-images/thumbnail/styles/F5JG41H2FVV/1721307213785/1.JPG
+2025-10-16 23:07:19,692 - INFO - Found 8 additional images.
+2025-10-16 23:07:19,764 - INFO - Found discounted price: MRP='\u20b9 4599.00', Sale Price='\u20b9 2299.00'
+2025-10-16 23:07:19,869 - INFO - Found sizes: []
+2025-10-16 23:07:19,895 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:07:19,896 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:19,896 - INFO - Successfully created 0 variant options.
+2025-10-16 23:07:23,230 - INFO - Successfully extracted title: Striped Regular Fit Twill Woven Shirt
+2025-10-16 23:07:23,446 - INFO - Successfully extracted details: 91% Nylon, 9% Elastane, Machine wash, Spread collar, Embroidered logo at chest, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Vertical striped pattern, Twill weave, Regular fit, Country Of Origin - Indonesia
+2025-10-16 23:07:23,533 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Men > Clothing > Shirts
+2025-10-16 23:07:23,575 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:07:23,622 - INFO - Successfully extracted material: 91% Nylon, 9% Elastane
+2025-10-16 23:07:23,961 - INFO - Set main image link to: https://cdn01.nnnow.com/web-images/thumbnail/styles/FJAZ8Q2OCX3/1747203893668/1.jpg
+2025-10-16 23:07:23,961 - INFO - Found 5 additional images.
+2025-10-16 23:07:24,059 - INFO - Found discounted price: MRP='\u20b9 6319.00', Sale Price='\u20b9 5687.00'
+2025-10-16 23:07:24,146 - INFO - Found sizes: ['44', '42', '40', '38', '46']
+2025-10-16 23:07:24,177 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:07:24,177 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:24,177 - INFO - Successfully created 10 variant options.
+2025-10-16 23:07:27,005 - INFO - Successfully extracted title: Satin Solid Shirt
+2025-10-16 23:07:27,212 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Satin weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:27,292 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:07:27,341 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:07:27,399 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:07:27,745 - INFO - Set main image link to: https://cdn00.nnnow.com/web-images/thumbnail/styles/W1N3PDMWFGR/1749019660032/1.jpg
+2025-10-16 23:07:27,745 - INFO - Found 7 additional images.
+2025-10-16 23:07:27,813 - INFO - Found discounted price: MRP='\u20b9 1999.00', Sale Price='\u20b9 959.00'
+2025-10-16 23:07:27,904 - INFO - Found sizes: []
+2025-10-16 23:07:27,948 - INFO - Found colors: ['rgb(255, 218, 185)', 'rgb(149, 138, 14)', 'rgb(255, 218, 185)', 'rgb(149, 138, 14)']
+2025-10-16 23:07:27,948 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:27,948 - INFO - Successfully created 0 variant options.
+2025-10-16 23:07:31,471 - INFO - Successfully extracted title: Satin Solid Shirt
+2025-10-16 23:07:31,659 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Satin weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:31,744 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:07:31,791 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:07:31,838 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:07:32,214 - INFO - Set main image link to: https://cdn08.nnnow.com/web-images/thumbnail/styles/L0MX5I5M86A/1749019315938/1.jpg
+2025-10-16 23:07:32,215 - INFO - Found 7 additional images.
+2025-10-16 23:07:32,298 - INFO - Found discounted price: MRP='\u20b9 1999.00', Sale Price='\u20b9 959.00'
+2025-10-16 23:07:32,409 - INFO - Found sizes: []
+2025-10-16 23:07:32,466 - INFO - Found colors: ['rgb(255, 218, 185)', 'rgb(149, 138, 14)', 'rgb(255, 218, 185)', 'rgb(149, 138, 14)']
+2025-10-16 23:07:32,466 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:32,466 - INFO - Successfully created 0 variant options.
+2025-10-16 23:07:38,254 - INFO - Successfully extracted title: Satin Solid Shirt
+2025-10-16 23:07:38,447 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Open placket, Three-quarter sleeves, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:38,526 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:07:38,576 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:07:38,630 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:07:38,974 - INFO - Set main image link to: https://cdn13.nnnow.com/web-images/thumbnail/styles/DL2LLMRSF6V/1746700830399/1.jpg
+2025-10-16 23:07:38,974 - INFO - Found 8 additional images.
+2025-10-16 23:07:39,049 - INFO - Found discounted price: MRP='\u20b9 2099.00', Sale Price='\u20b9 1007.00'
+2025-10-16 23:07:39,138 - INFO - Found sizes: []
+2025-10-16 23:07:39,189 - INFO - Found colors: ['rgb(255, 218, 185)', 'rgb(255, 0, 51)', 'rgb(255, 218, 185)', 'rgb(255, 0, 51)']
+2025-10-16 23:07:39,189 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:39,190 - INFO - Successfully created 0 variant options.
+2025-10-16 23:07:44,141 - INFO - Successfully extracted title: Vertical Striped Shirt
+2025-10-16 23:07:44,311 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Full button placket, Long sleeves, Curved hemline, Vertical striped pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:44,422 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:07:44,460 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:07:44,500 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:07:44,836 - INFO - Set main image link to: https://cdn02.nnnow.com/web-images/thumbnail/styles/NL50QFV526Z/1749019558235/1.jpg
+2025-10-16 23:07:44,838 - INFO - Found 7 additional images.
+2025-10-16 23:07:44,911 - INFO - Found discounted price: MRP='\u20b9 2699.00', Sale Price='\u20b9 1754.00'
+2025-10-16 23:07:44,999 - INFO - Found sizes: []
+2025-10-16 23:07:45,026 - INFO - Found colors: ['rgb(224, 176, 255)', 'rgb(224, 176, 255)']
+2025-10-16 23:07:45,027 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:45,027 - INFO - Successfully created 0 variant options.
+2025-10-16 23:07:52,346 - INFO - Successfully extracted title: Satin Solid Shirt
+2025-10-16 23:07:52,503 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Open placket, Three-quarter sleeves, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:07:52,604 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:07:52,644 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:07:52,688 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:07:53,040 - INFO - Set main image link to: https://cdn10.nnnow.com/web-images/thumbnail/styles/3CKXWFPM139/1746700826999/1.jpg
+2025-10-16 23:07:53,040 - INFO - Found 7 additional images.
+2025-10-16 23:07:53,111 - INFO - Found discounted price: MRP='\u20b9 2099.00', Sale Price='\u20b9 1364.00'
+2025-10-16 23:07:53,204 - INFO - Found sizes: []
+2025-10-16 23:07:53,245 - INFO - Found colors: ['rgb(255, 218, 185)', 'rgb(255, 0, 51)', 'rgb(255, 218, 185)', 'rgb(255, 0, 51)']
+2025-10-16 23:07:53,245 - INFO - Inferred gender as: unisex
+2025-10-16 23:07:53,245 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:00,408 - INFO - Successfully extracted title: Solid Tie Front Shirt
+2025-10-16 23:08:00,608 - INFO - Successfully extracted details: 100% Post Consumer Reprocessed Polyester, Hand wash, Mandarin collar, Short open placket, Short sleeves, Tie knot at front hem, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:08:00,716 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:00,763 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:00,810 - INFO - Successfully extracted material: 100% Post Consumer Reprocessed Polyester
+2025-10-16 23:08:01,241 - INFO - Set main image link to: https://cdn04.nnnow.com/web-images/thumbnail/styles/GM5FQ3A6OAZ/1722238457894/1.JPG
+2025-10-16 23:08:01,241 - INFO - Found 8 additional images.
+2025-10-16 23:08:01,328 - INFO - Found discounted price: MRP='\u20b9 3599.00', Sale Price='\u20b9 1799.00'
+2025-10-16 23:08:01,525 - INFO - Found sizes: []
+2025-10-16 23:08:01,567 - INFO - Found colors: ['rgb(0, 0, 0)', 'rgb(0, 0, 0)']
+2025-10-16 23:08:01,567 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:01,567 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:05,045 - INFO - Successfully extracted title: Women Striped Casual Shirts
+2025-10-16 23:08:05,253 - INFO - Successfully extracted details: 66% Sustainable Viscose, 34% Ecovero Viscose, Hand Wash, Spread collar, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Vertical Striped pattern, Twill weave, Regular fit, Country Of Origin - Cambodia
+2025-10-16 23:08:05,382 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:05,431 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:05,481 - INFO - Successfully extracted material: 66% Sustainable Viscose, 34% Ecovero Viscose
+2025-10-16 23:08:06,075 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/IWPS0GY9E3Q/1722323430195/1.JPG
+2025-10-16 23:08:06,076 - INFO - Found 8 additional images.
+2025-10-16 23:08:06,190 - INFO - Found discounted price: MRP='\u20b9 4845.00', Sale Price='\u20b9 2422.00'
+2025-10-16 23:08:06,363 - INFO - Found sizes: []
+2025-10-16 23:08:06,485 - INFO - Found colors: ['rgb(255, 235, 205)', 'rgb(255, 235, 205)']
+2025-10-16 23:08:06,486 - INFO - Inferred gender as: female
+2025-10-16 23:08:06,486 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:09,675 - INFO - Successfully extracted title: Relaxed Fit Poplin Shirt
+2025-10-16 23:08:09,897 - INFO - Successfully extracted details: 100% Better Cotton Initiative, Hand wash, Semi-spread collar, Full button placket, Long sleeves with rounded cuffs, Straight hemline, Solid pattern, Poplin weave, Relaxed fit, Country Of Origin - Indonesia
+2025-10-16 23:08:10,015 - INFO - Successfully extracted category: Home > Calvin Klein Jeans > Women > Clothing > Shirts
+2025-10-16 23:08:10,068 - INFO - Successfully extracted brand: CALVIN KLEIN JEANS
+2025-10-16 23:08:10,124 - INFO - Successfully extracted material: 100% Better Cotton Initiative
+2025-10-16 23:08:10,543 - INFO - Set main image link to: https://cdn03.nnnow.com/web-images/thumbnail/styles/D95JRPWE6G4/1727687618023/1.jpg
+2025-10-16 23:08:10,544 - INFO - Found 7 additional images.
+2025-10-16 23:08:10,648 - INFO - Found discounted price: MRP='\u20b9 5599.00', Sale Price='\u20b9 3359.00'
+2025-10-16 23:08:10,811 - INFO - Found sizes: []
+2025-10-16 23:08:10,851 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:08:10,851 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:10,852 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:14,757 - INFO - Successfully extracted title: Relaxed Fit Poplin Shirt
+2025-10-16 23:08:14,985 - INFO - Successfully extracted details: 100% Better Cotton Initiative, Hand wash, Semi-spread collar, Full button placket, Long sleeves with rounded cuffs, Straight hemline, Solid pattern, Poplin weave, Relaxed fit, Country Of Origin - Indonesia
+2025-10-16 23:08:15,105 - INFO - Successfully extracted category: Home > Calvin Klein Jeans > Women > Clothing > Shirts
+2025-10-16 23:08:15,153 - INFO - Successfully extracted brand: CALVIN KLEIN JEANS
+2025-10-16 23:08:15,204 - INFO - Successfully extracted material: 100% Better Cotton Initiative
+2025-10-16 23:08:15,744 - INFO - Set main image link to: https://cdn05.nnnow.com/web-images/thumbnail/styles/SHXI8FN52KC/1727687622707/1.jpg
+2025-10-16 23:08:15,744 - INFO - Found 7 additional images.
+2025-10-16 23:08:15,842 - INFO - Found discounted price: MRP='\u20b9 5599.00', Sale Price='\u20b9 3359.00'
+2025-10-16 23:08:15,998 - INFO - Found sizes: []
+2025-10-16 23:08:16,039 - INFO - Found colors: ['rgb(255, 255, 255)', 'rgb(255, 255, 255)']
+2025-10-16 23:08:16,039 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:16,039 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:19,679 - INFO - Successfully extracted title: Solid Lace Feminine Shirt
+2025-10-16 23:08:19,905 - INFO - Successfully extracted details: 100% Cotton, Hand wash, Cutaway collar, Full button placket, Long sleeves with barrel cuffs and lace detailing, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:08:20,027 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:20,092 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:20,158 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:08:20,622 - INFO - Set main image link to: https://cdn15.nnnow.com/web-images/thumbnail/styles/Q6M93MVDK71/1690360983004/1.jpg
+2025-10-16 23:08:20,622 - INFO - Found 6 additional images.
+2025-10-16 23:08:20,704 - INFO - Found discounted price: MRP='\u20b9 3999.00', Sale Price='\u20b9 4599.00'
+2025-10-16 23:08:20,845 - INFO - Found sizes: []
+2025-10-16 23:08:20,882 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:08:20,882 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:20,882 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:23,528 - INFO - Successfully extracted title: Spread Collar Check Shirt
+2025-10-16 23:08:23,734 - INFO - Successfully extracted details: 100% Rayon, Machine wash, Spread collar, Chest patch pocket, Full button placket, Drop shoulders, Long sleeves with barrel cuffs, Curved hem, Checked, Country Of Origin - India
+2025-10-16 23:08:23,859 - INFO - Successfully extracted category: Home > Flying Machine Women > Women > Clothing > Shirts
+2025-10-16 23:08:23,914 - INFO - Successfully extracted brand: FLYING MACHINE WOMEN
+2025-10-16 23:08:23,974 - INFO - Successfully extracted material: 100% Rayon
+2025-10-16 23:08:24,309 - INFO - Set main image link to: https://cdn00.nnnow.com/web-images/thumbnail/styles/5D8TYTFDT87/1610532628258/1.jpg
+2025-10-16 23:08:24,310 - INFO - Found 6 additional images.
+2025-10-16 23:08:24,393 - INFO - Found discounted price: MRP='\u20b9 1599.00', Sale Price='\u20b9 719.00'
+2025-10-16 23:08:24,515 - INFO - Found sizes: []
+2025-10-16 23:08:24,544 - INFO - Found colors: ['rgb(0, 0, 0)', 'rgb(0, 0, 0)']
+2025-10-16 23:08:24,544 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:24,544 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:28,156 - INFO - Successfully extracted title: Notch Neck Printed Shirt
+2025-10-16 23:08:28,287 - INFO - Successfully extracted details: 100% Rayon, Machine wash, Notch mandarin collar, Sleeveless, Full buttoned front, Curved hem, All-over chevron print
+2025-10-16 23:08:28,390 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:08:28,433 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:08:28,481 - INFO - Successfully extracted material: 100% Rayon
+2025-10-16 23:08:28,747 - INFO - Set main image link to: https://cdn14.nnnow.com/web-images/thumbnail/styles/LHZOGVS760D/1591006660725/1.JPG
+2025-10-16 23:08:28,747 - INFO - Found 5 additional images.
+2025-10-16 23:08:28,831 - INFO - Found discounted price: MRP='\u20b9 1599.00', Sale Price='\u20b9 719.00'
+2025-10-16 23:08:28,948 - INFO - Found sizes: []
+2025-10-16 23:08:28,979 - INFO - Found colors: ['rgb(255, 255, 255)', 'rgb(255, 255, 255)']
+2025-10-16 23:08:28,979 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:28,979 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:32,227 - INFO - Successfully extracted title: Women Solid Casual Shirts
+2025-10-16 23:08:32,429 - INFO - Successfully extracted details: 100% Silk, Hand Wash, Spread collar, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Solid pattern, Twill weave, Relaxed fit, Country Of Origin - China
+2025-10-16 23:08:32,554 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:32,607 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:32,664 - INFO - Successfully extracted material: 100% Silk
+2025-10-16 23:08:33,106 - INFO - Set main image link to: https://cdn11.nnnow.com/web-images/thumbnail/styles/N8TZVGBR1A3/1722583354869/1.JPG
+2025-10-16 23:08:33,106 - INFO - Found 8 additional images.
+2025-10-16 23:08:33,197 - INFO - Found discounted price: MRP='\u20b9 6319.00', Sale Price='\u20b9 3159.00'
+2025-10-16 23:08:33,316 - INFO - Found sizes: []
+2025-10-16 23:08:33,345 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:08:33,346 - INFO - Inferred gender as: female
+2025-10-16 23:08:33,346 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:36,416 - INFO - Successfully extracted title: UWAW25SHT295 BROWN Womens Shirt
+2025-10-16 23:08:36,605 - INFO - Successfully extracted details: 83% Viscose, 17% Nylon, Machine wash, Spread collar, Logo at chest, Full placket, Long sleeves with barrel cuffs, Curved hemline, Floral self design pattern, Regular fit, Country Of Origin - India
+2025-10-16 23:08:36,701 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:08:36,742 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:08:36,782 - INFO - Successfully extracted material: 83% Viscose, 17% Nylon
+2025-10-16 23:08:37,117 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/4LXGP09UH21/1758106448904/1.jpg
+2025-10-16 23:08:37,118 - INFO - Found 7 additional images.
+2025-10-16 23:08:42,509 - INFO - Discounted price structure not found. Checking for single price or range...
+2025-10-16 23:08:42,560 - INFO - Found price range: High='\u20b9 3160.00', Low='\u20b9 3159.00'
+2025-10-16 23:08:42,664 - INFO - Found sizes: []
+2025-10-16 23:08:42,714 - INFO - Found colors: ['rgb(183, 65, 14)', 'rgb(102, 51, 0)', 'rgb(183, 65, 14)', 'rgb(102, 51, 0)']
+2025-10-16 23:08:42,714 - INFO - Inferred gender as: female
+2025-10-16 23:08:42,714 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:46,654 - INFO - Successfully extracted title: Relaxed Fit Striped Shirt
+2025-10-16 23:08:46,871 - INFO - Successfully extracted details: 100% Organic Cotton, Machine wash, Button-down collar, Logo at chest, Full button placket, Long sleeves with mitered cuffs, Curved hemline, Vertical striped pattern, Dobby weave, Relaxed fit, Country Of Origin - Cambodia
+2025-10-16 23:08:46,971 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:47,022 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:47,076 - INFO - Successfully extracted material: 100% Organic Cotton
+2025-10-16 23:08:47,506 - INFO - Set main image link to: https://cdn06.nnnow.com/web-images/thumbnail/styles/ZL3NXQ1BL05/1731569351454/1.jpg
+2025-10-16 23:08:47,506 - INFO - Found 7 additional images.
+2025-10-16 23:08:47,589 - INFO - Found discounted price: MRP='\u20b9 4599.00', Sale Price='\u20b9 2299.00'
+2025-10-16 23:08:47,692 - INFO - Found sizes: ['24', '26', '28', '30', '32', '34']
+2025-10-16 23:08:47,732 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:08:47,732 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:47,732 - INFO - Successfully created 12 variant options.
+2025-10-16 23:08:50,840 - INFO - Successfully extracted title: Heritage Vertical Striped Shirt
+2025-10-16 23:08:51,053 - INFO - Successfully extracted details: 98% Organic Cotton, 2% Elastane, Hand wash, Cutaway collar, Logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Vertical striped pattern, Oxford weave, Regular fit, Country Of Origin - India
+2025-10-16 23:08:51,147 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:51,196 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:51,246 - INFO - Successfully extracted material: 98% Organic Cotton, 2% Elastane
+2025-10-16 23:08:51,627 - INFO - Set main image link to: https://cdn18.nnnow.com/web-images/thumbnail/styles/IMC82V3C49P/1717667065965/1.jpg
+2025-10-16 23:08:51,627 - INFO - Found 7 additional images.
+2025-10-16 23:08:51,700 - INFO - Found discounted price: MRP='\u20b9 3599.00', Sale Price='\u20b9 1799.00'
+2025-10-16 23:08:51,809 - INFO - Found sizes: []
+2025-10-16 23:08:51,842 - INFO - Found colors: ['rgb(255, 255, 255)', 'rgb(255, 255, 255)']
+2025-10-16 23:08:51,842 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:51,842 - INFO - Successfully created 0 variant options.
+2025-10-16 23:08:55,258 - INFO - Successfully extracted title: Solid Heritage Oxford Shirt
+2025-10-16 23:08:55,430 - INFO - Successfully extracted details: Cotton blend, Machine wash, Spread collar, Embroidered logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Oxford weave, Classic fit, Country Of Origin - India
+2025-10-16 23:08:55,511 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:08:55,551 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:08:55,717 - WARNING - No list item with a '%' sign was found for material.
+2025-10-16 23:08:56,025 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/HCX8U8U3MPV/1704272149162/1.jpg
+2025-10-16 23:08:56,025 - INFO - Found 6 additional images.
+2025-10-16 23:08:56,088 - INFO - Found discounted price: MRP='\u20b9 3999.00', Sale Price='\u20b9 1999.00'
+2025-10-16 23:08:56,244 - INFO - Found sizes: []
+2025-10-16 23:08:56,275 - INFO - Found colors: ['rgb(0, 128, 0)', 'rgb(0, 128, 0)']
+2025-10-16 23:08:56,276 - INFO - Inferred gender as: unisex
+2025-10-16 23:08:56,276 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:00,403 - INFO - Successfully extracted title: Relaxed Fit Striped Shirt
+2025-10-16 23:09:00,602 - INFO - Successfully extracted details: 100% Organic Cotton, Machine wash, Button-down collar, Logo at chest, Full button placket, Long sleeves with mitered cuffs, Curved hemline, Vertical striped pattern, Dobby weave, Relaxed fit, Country Of Origin - Cambodia
+2025-10-16 23:09:00,756 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:09:00,800 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:09:00,844 - INFO - Successfully extracted material: 100% Organic Cotton
+2025-10-16 23:09:01,209 - INFO - Set main image link to: https://cdn07.nnnow.com/web-images/thumbnail/styles/QHX1RUPUTSG/1731569235995/1.jpg
+2025-10-16 23:09:01,209 - INFO - Found 7 additional images.
+2025-10-16 23:09:01,285 - INFO - Found discounted price: MRP='\u20b9 4999.00', Sale Price='\u20b9 2499.00'
+2025-10-16 23:09:01,387 - INFO - Found sizes: ['24', '26', '28', '30', '32', '34']
+2025-10-16 23:09:01,445 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:09:01,445 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:01,445 - INFO - Successfully created 12 variant options.
+2025-10-16 23:09:05,368 - INFO - Successfully extracted title: Woven Label Cropped Shirt
+2025-10-16 23:09:05,551 - INFO - Successfully extracted details: 100% BCI Cotton, Machine wash, Spread collar, Chest patch pocket with logo, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Vertical striped pattern, Regular weave, Cropped, Country Of Origin - India
+2025-10-16 23:09:05,631 - INFO - Successfully extracted category: Home > Calvin Klein > Women > Clothing > Shirts
+2025-10-16 23:09:05,672 - INFO - Successfully extracted brand: CALVIN KLEIN
+2025-10-16 23:09:05,715 - INFO - Successfully extracted material: 100% BCI Cotton
+2025-10-16 23:09:06,004 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/L77ZIILBMKV/1704264476488/1.jpg
+2025-10-16 23:09:06,004 - INFO - Found 6 additional images.
+2025-10-16 23:09:06,079 - INFO - Found discounted price: MRP='\u20b9 5999.00', Sale Price='\u20b9 3599.00'
+2025-10-16 23:09:06,228 - INFO - Found sizes: []
+2025-10-16 23:09:06,254 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:09:06,254 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:06,254 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:09,319 - INFO - Successfully extracted title: Regular Fit Solid Shirt
+2025-10-16 23:09:09,522 - INFO - Successfully extracted details: 92% Polyester, 8% Nylon, Machine wash, Spread collar, Logo at chest, Full concealed button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Regular fit, Country Of Origin - India
+2025-10-16 23:09:09,624 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:09:09,676 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:09:09,727 - INFO - Successfully extracted material: 92% Polyester, 8% Nylon
+2025-10-16 23:09:10,086 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/DUF332J4SEG/1758106457618/1.jpg
+2025-10-16 23:09:10,086 - INFO - Found 7 additional images.
+2025-10-16 23:09:10,170 - INFO - Found discounted price: MRP='\u20b9 1999.00', Sale Price='\u20b9 2799.00'
+2025-10-16 23:09:10,271 - INFO - Found sizes: []
+2025-10-16 23:09:10,322 - INFO - Found colors: ['rgb(181, 101, 29)', 'rgb(114, 47, 55)', 'rgb(181, 101, 29)', 'rgb(114, 47, 55)']
+2025-10-16 23:09:10,322 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:10,322 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:13,324 - INFO - Successfully extracted title: Relaxed Fit Satin Shirt
+2025-10-16 23:09:13,529 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Relaxed fit, Country Of Origin - India
+2025-10-16 23:09:13,625 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:09:13,658 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:09:13,699 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:09:13,946 - INFO - Set main image link to: https://cdn04.nnnow.com/web-images/thumbnail/styles/4PWVRTR3W5K/1758112370514/1.jpg
+2025-10-16 23:09:13,948 - INFO - Found 7 additional images.
+2025-10-16 23:09:14,017 - INFO - Found discounted price: MRP='\u20b9 2599.00', Sale Price='\u20b9 1871.00'
+2025-10-16 23:09:14,100 - INFO - Found sizes: []
+2025-10-16 23:09:14,149 - INFO - Found colors: ['rgb(255, 182, 193)', 'rgb(128, 0, 0)', 'rgb(255, 182, 193)', 'rgb(128, 0, 0)']
+2025-10-16 23:09:14,149 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:14,149 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:19,071 - INFO - Successfully extracted title: Notched Lapel Pleated Shirt
+2025-10-16 23:09:19,291 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Notched lapel collar, Logo at chest, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Twill weave, Relaxed fit, Country Of Origin - India
+2025-10-16 23:09:19,397 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:09:19,450 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:09:19,502 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:09:19,886 - INFO - Set main image link to: https://cdn18.nnnow.com/web-images/thumbnail/styles/SIFCDKQG7LQ/1753776763907/1.jpg
+2025-10-16 23:09:19,887 - INFO - Found 7 additional images.
+2025-10-16 23:09:20,018 - INFO - Found discounted price: MRP='\u20b9 2499.00', Sale Price='\u20b9 1124.00'
+2025-10-16 23:09:20,144 - INFO - Found sizes: []
+2025-10-16 23:09:20,204 - INFO - Found colors: ['rgb(255, 218, 185)', 'rgb(147, 112, 219)', 'rgb(255, 218, 185)', 'rgb(147, 112, 219)']
+2025-10-16 23:09:20,204 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:20,204 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:23,006 - INFO - Successfully extracted title: Regular Fit Solid Shirt
+2025-10-16 23:09:23,329 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Logo at chest, Short button placket, Short sleeves with elasticated cuffs, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:09:23,433 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:09:23,484 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:09:23,544 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:09:24,164 - INFO - Set main image link to: https://cdn16.nnnow.com/web-images/thumbnail/styles/YCL3789PYV2/1752569229246/1.jpg
+2025-10-16 23:09:24,165 - INFO - Found 7 additional images.
+2025-10-16 23:09:24,300 - INFO - Found discounted price: MRP='\u20b9 2399.00', Sale Price='\u20b9 1079.00'
+2025-10-16 23:09:24,410 - INFO - Found sizes: []
+2025-10-16 23:09:24,517 - INFO - Found colors: ['rgb(0, 0, 255)', 'rgb(255, 255, 255)', 'rgb(0, 0, 255)', 'rgb(255, 255, 255)']
+2025-10-16 23:09:24,517 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:24,517 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:36,239 - INFO - Successfully extracted title: Pure Cotton Floral Shirt
+2025-10-16 23:09:36,424 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Full button placket, Puffed long sleeves with barrel cuffs, Curved hemline, Floral printed pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:09:36,513 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:09:36,551 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:09:36,593 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:09:37,058 - INFO - Set main image link to: https://cdn14.nnnow.com/web-images/thumbnail/styles/OMSR8VMNBKG/1715340886555/1.jpg
+2025-10-16 23:09:37,059 - INFO - Found 6 additional images.
+2025-10-16 23:09:42,606 - INFO - Discounted price structure not found. Checking for single price or range...
+2025-10-16 23:09:53,051 - ERROR - Could not extract any price information: Message: 
+
+2025-10-16 23:09:53,213 - INFO - Found sizes: []
+2025-10-16 23:09:53,259 - INFO - Found colors: ['rgb(0, 0, 255)', 'rgb(0, 0, 255)']
+2025-10-16 23:09:53,259 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:53,259 - INFO - Successfully created 0 variant options.
+2025-10-16 23:09:56,443 - INFO - Successfully extracted title: Concelaed Placket Solid Shirt
+2025-10-16 23:09:56,630 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Logo at chest, Full concealed button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Twill weave, Regular fit, Country Of Origin - India
+2025-10-16 23:09:56,720 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:09:56,756 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:09:56,798 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:09:57,264 - INFO - Set main image link to: https://cdn19.nnnow.com/web-images/thumbnail/styles/MHPN32NS6GO/1749019315916/1.jpg
+2025-10-16 23:09:57,265 - INFO - Found 7 additional images.
+2025-10-16 23:09:57,327 - INFO - Found discounted price: MRP='\u20b9 1999.00', Sale Price='\u20b9 1359.00'
+2025-10-16 23:09:57,421 - INFO - Found sizes: []
+2025-10-16 23:09:57,446 - INFO - Found colors: ['rgb(255, 255, 255)', 'rgb(255, 255, 255)']
+2025-10-16 23:09:57,446 - INFO - Inferred gender as: unisex
+2025-10-16 23:09:57,446 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:00,302 - INFO - Successfully extracted title: Satin Floral Printed Shirt
+2025-10-16 23:10:00,492 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Floral printed pattern, Satin weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:00,592 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:00,642 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:00,693 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:10:01,221 - INFO - Set main image link to: https://cdn09.nnnow.com/web-images/thumbnail/styles/BVTDSIDGKAZ/1755172638841/1.jpg
+2025-10-16 23:10:01,221 - INFO - Found 8 additional images.
+2025-10-16 23:10:01,312 - INFO - Found discounted price: MRP='\u20b9 2399.00', Sale Price='\u20b9 1631.00'
+2025-10-16 23:10:01,438 - INFO - Found sizes: []
+2025-10-16 23:10:01,502 - INFO - Found colors: ['rgb(255, 255, 204)', 'rgb(0, 0, 0)', 'rgb(255, 255, 204)', 'rgb(0, 0, 0)']
+2025-10-16 23:10:01,502 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:01,502 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:05,962 - INFO - Successfully extracted title: Metallic Logo Solid Shirt
+2025-10-16 23:10:06,217 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Metallic logo at chest, French button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:06,317 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:06,364 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:06,411 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:10:06,859 - INFO - Set main image link to: https://cdn14.nnnow.com/web-images/thumbnail/styles/JDFMCE4LS6B/1707213856048/1.jpg
+2025-10-16 23:10:06,860 - INFO - Found 6 additional images.
+2025-10-16 23:10:06,951 - INFO - Found discounted price: MRP='\u20b9 1999.00', Sale Price='\u20b9 1299.00'
+2025-10-16 23:10:07,076 - INFO - Found sizes: []
+2025-10-16 23:10:07,123 - INFO - Found colors: ['rgb(255, 230, 0)', 'rgb(0, 0, 255)', 'rgb(255, 230, 0)', 'rgb(0, 0, 255)']
+2025-10-16 23:10:07,124 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:07,124 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:10,707 - INFO - Successfully extracted title: Pure Cotton Floral Shirt
+2025-10-16 23:10:10,885 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Floral printed pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:10,962 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:11,009 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:11,061 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:10:11,458 - INFO - Set main image link to: https://cdn09.nnnow.com/web-images/thumbnail/styles/OGZT7XH98R8/1707128576108/1.jpg
+2025-10-16 23:10:11,459 - INFO - Found 6 additional images.
+2025-10-16 23:10:11,628 - INFO - Found discounted price: MRP='\u20b9 2399.00', Sale Price='\u20b9 1079.00'
+2025-10-16 23:10:11,738 - INFO - Found sizes: []
+2025-10-16 23:10:11,774 - INFO - Found colors: ['rgb(0, 0, 255)', 'rgb(0, 0, 255)']
+2025-10-16 23:10:11,774 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:11,774 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:14,723 - INFO - Successfully extracted title: Relaxed Fit Textured Shirt
+2025-10-16 23:10:14,917 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Textured self design pattern, Regular weave, Relaxed fit, Country Of Origin - India
+2025-10-16 23:10:15,014 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:15,056 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:15,107 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:10:15,532 - INFO - Set main image link to: https://cdn17.nnnow.com/web-images/thumbnail/styles/WBX890EUCUX/1753091376027/1.jpg
+2025-10-16 23:10:15,532 - INFO - Found 8 additional images.
+2025-10-16 23:10:15,629 - INFO - Found discounted price: MRP='\u20b9 2699.00', Sale Price='\u20b9 1835.00'
+2025-10-16 23:10:15,760 - INFO - Found sizes: []
+2025-10-16 23:10:15,824 - INFO - Found colors: ['rgb(183, 65, 14)', 'rgb(255, 255, 255)', 'rgb(183, 65, 14)', 'rgb(255, 255, 255)']
+2025-10-16 23:10:15,824 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:15,824 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:19,025 - INFO - Successfully extracted title: Brand Embroidered Oxford Shirt
+2025-10-16 23:10:19,209 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Brand embroidered pattern, Oxford weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:19,301 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:19,340 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:19,383 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:10:19,813 - INFO - Set main image link to: https://cdn01.nnnow.com/web-images/thumbnail/styles/TR032J8OWSH/1724152410105/1.jpg
+2025-10-16 23:10:19,813 - INFO - Found 8 additional images.
+2025-10-16 23:10:19,907 - INFO - Found discounted price: MRP='\u20b9 2599.00', Sale Price='\u20b9 1169.00'
+2025-10-16 23:10:20,030 - INFO - Found sizes: []
+2025-10-16 23:10:20,067 - INFO - Found colors: ['rgb(255, 218, 185)', 'rgb(255, 218, 185)']
+2025-10-16 23:10:20,067 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:20,067 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:23,991 - INFO - Successfully extracted title: UWAW23SH040 Blue Womens Shirt
+2025-10-16 23:10:24,153 - INFO - Successfully extracted details: Cotton blend, Machine wash, Spread collar, Concealed full button placket, Long sleeves with barrel cuffs, Curved hem, Vertical striped and embroidered pattern, Regular weave, Country Of Origin - India
+2025-10-16 23:10:24,271 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:24,328 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:24,504 - WARNING - No list item with a '%' sign was found for material.
+2025-10-16 23:10:24,809 - INFO - Set main image link to: https://cdn02.nnnow.com/web-images/thumbnail/styles/9025DT490KU/1696940363910/1.jpg
+2025-10-16 23:10:24,809 - INFO - Found 6 additional images.
+2025-10-16 23:10:24,884 - INFO - Found discounted price: MRP='\u20b9 3581.00', Sale Price='\u20b9 2327.00'
+2025-10-16 23:10:25,025 - INFO - Found sizes: []
+2025-10-16 23:10:25,051 - INFO - Found colors: ['rgb(0, 0, 255)', 'rgb(0, 0, 255)']
+2025-10-16 23:10:25,052 - INFO - Inferred gender as: female
+2025-10-16 23:10:25,052 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:27,956 - INFO - Successfully extracted title: Double-Breated Satin Shirt
+2025-10-16 23:10:28,159 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Shawl collar, Double-breated button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Satin weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:28,243 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:28,277 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:28,312 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:10:28,689 - INFO - Set main image link to: https://cdn06.nnnow.com/web-images/thumbnail/styles/0ZTZSTA6WQG/1748252773746/1.jpg
+2025-10-16 23:10:28,689 - INFO - Found 8 additional images.
+2025-10-16 23:10:28,838 - INFO - Found discounted price: MRP='\u20b9 2199.00', Sale Price='\u20b9 1099.00'
+2025-10-16 23:10:28,944 - INFO - Found sizes: []
+2025-10-16 23:10:28,975 - INFO - Found colors: ['rgb(149, 138, 14)', 'rgb(149, 138, 14)']
+2025-10-16 23:10:28,975 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:28,975 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:31,983 - INFO - Successfully extracted title: Regular Fit Solid Shirt
+2025-10-16 23:10:32,167 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Logo at chest, Full concealed button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Twill weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:32,259 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:32,297 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:32,345 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:10:32,638 - INFO - Set main image link to: https://cdn19.nnnow.com/web-images/thumbnail/styles/BIL5PT165RB/1753770851719/1.jpg
+2025-10-16 23:10:32,638 - INFO - Found 7 additional images.
+2025-10-16 23:10:32,697 - INFO - Found discounted price: MRP='\u20b9 1999.00', Sale Price='\u20b9 1359.00'
+2025-10-16 23:10:32,771 - INFO - Found sizes: []
+2025-10-16 23:10:32,792 - INFO - Found colors: ['rgb(0, 0, 0)', 'rgb(0, 0, 0)']
+2025-10-16 23:10:32,792 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:32,792 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:36,028 - INFO - Successfully extracted title: Double-Breasted Satin Shirt
+2025-10-16 23:10:36,186 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Shawl neck, Double breasted button closure, Long sleeves with buttoned cuffs, Straight hemline, Solid pattern, Satin weave, Relaxed fit, Country Of Origin - India
+2025-10-16 23:10:36,251 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:36,283 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:36,319 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:10:36,617 - INFO - Set main image link to: https://cdn14.nnnow.com/web-images/thumbnail/styles/B1I13F9OE34/1746707591957/1.jpg
+2025-10-16 23:10:36,617 - INFO - Found 7 additional images.
+2025-10-16 23:10:36,676 - INFO - Found discounted price: MRP='\u20b9 2199.00', Sale Price='\u20b9 1055.00'
+2025-10-16 23:10:36,759 - INFO - Found sizes: []
+2025-10-16 23:10:36,785 - INFO - Found colors: ['rgb(255, 0, 51)', 'rgb(255, 0, 51)']
+2025-10-16 23:10:36,785 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:36,786 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:39,802 - INFO - Successfully extracted title: Lace Detail Chiffon Shirt
+2025-10-16 23:10:39,961 - INFO - Successfully extracted details: 100% Polyester, Machine wash, Spread collar, Lace detailing at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Solid pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:40,036 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:40,065 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:40,095 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:10:40,344 - INFO - Set main image link to: https://cdn01.nnnow.com/web-images/thumbnail/styles/DG0RT4KIBDN/1712915982904/1.jpg
+2025-10-16 23:10:40,344 - INFO - Found 6 additional images.
+2025-10-16 23:10:40,412 - INFO - Found discounted price: MRP='\u20b9 2599.00', Sale Price='\u20b9 1689.00'
+2025-10-16 23:10:40,507 - INFO - Found sizes: []
+2025-10-16 23:10:40,544 - INFO - Found colors: ['rgb(183, 65, 14)', 'rgb(0, 128, 0)', 'rgb(183, 65, 14)', 'rgb(0, 128, 0)']
+2025-10-16 23:10:40,544 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:40,544 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:43,418 - INFO - Successfully extracted title: Regular Fit Striped Shirt
+2025-10-16 23:10:43,691 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Vertical striped pattern, Twill weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:43,776 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:43,810 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:43,846 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:10:44,149 - INFO - Set main image link to: https://cdn01.nnnow.com/web-images/thumbnail/styles/BFNPVUJL8O8/1754292400197/1.jpg
+2025-10-16 23:10:44,150 - INFO - Found 8 additional images.
+2025-10-16 23:10:44,214 - INFO - Found discounted price: MRP='\u20b9 2599.00', Sale Price='\u20b9 1819.00'
+2025-10-16 23:10:44,298 - INFO - Found sizes: []
+2025-10-16 23:10:44,327 - INFO - Found colors: ['rgb(0, 128, 0)', 'rgb(0, 128, 0)']
+2025-10-16 23:10:44,327 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:44,328 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:47,454 - INFO - Successfully extracted title: Women Printed Casual Shirt
+2025-10-16 23:10:47,658 - INFO - Successfully extracted details: 66% Sustainable Viscose, 34% Ecovero Viscose, Hand wash, Spread collar, Full button placket, Long sleeves with rounded cuffs, Curved hemline, Geometric printed pattern, Twill weave, Relaxed fit, Country Of Origin - Cambodia
+2025-10-16 23:10:47,782 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:10:47,821 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:10:47,872 - INFO - Successfully extracted material: 66% Sustainable Viscose, 34% Ecovero Viscose
+2025-10-16 23:10:48,263 - INFO - Set main image link to: https://cdn09.nnnow.com/web-images/thumbnail/styles/5B59N51PC4Y/1754376471177/1.jpg
+2025-10-16 23:10:48,263 - INFO - Found 7 additional images.
+2025-10-16 23:10:48,348 - INFO - Found discounted price: MRP='\u20b9 5265.00', Sale Price='\u20b9 2948.00'
+2025-10-16 23:10:48,448 - INFO - Found sizes: []
+2025-10-16 23:10:48,479 - INFO - Found colors: ['rgb(255, 0, 0)', 'rgb(255, 0, 0)']
+2025-10-16 23:10:48,480 - INFO - Inferred gender as: female
+2025-10-16 23:10:48,480 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:52,185 - INFO - Successfully extracted title: Heritage Chambray Shirt
+2025-10-16 23:10:52,399 - INFO - Successfully extracted details: 100% Lyocell, Hand wash, Cutaway collar, Logo at chest, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Washed pattern, Denim weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:52,482 - INFO - Successfully extracted category: Home > Tommy Hilfiger > Women > Clothing > Shirts
+2025-10-16 23:10:52,522 - INFO - Successfully extracted brand: TOMMY HILFIGER
+2025-10-16 23:10:52,562 - INFO - Successfully extracted material: 100% Lyocell
+2025-10-16 23:10:52,874 - INFO - Set main image link to: https://cdn06.nnnow.com/web-images/thumbnail/styles/L9I4U6V33SP/1717667121885/1.jpg
+2025-10-16 23:10:52,874 - INFO - Found 7 additional images.
+2025-10-16 23:10:52,937 - INFO - Found discounted price: MRP='\u20b9 3999.00', Sale Price='\u20b9 1999.00'
+2025-10-16 23:10:53,030 - INFO - Found sizes: []
+2025-10-16 23:10:53,057 - INFO - Found colors: ['rgb(0, 0, 204)', 'rgb(0, 0, 204)']
+2025-10-16 23:10:53,057 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:53,057 - INFO - Successfully created 0 variant options.
+2025-10-16 23:10:56,143 - INFO - Successfully extracted title: Brand Embroidered Shirt
+2025-10-16 23:10:56,289 - INFO - Successfully extracted details: 100% Cotton, Machine wash, Spread collar, Logo at chest, Full concealed button placket, Long sleeves with barrel cuffs, Curved hemline, Vertical striped with brand embroidered pattern, Dobby weave, Regular fit, Country Of Origin - India
+2025-10-16 23:10:56,357 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:10:56,391 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:10:56,440 - INFO - Successfully extracted material: 100% Cotton
+2025-10-16 23:10:56,745 - INFO - Set main image link to: https://cdn11.nnnow.com/web-images/thumbnail/styles/ZVBZZAJILL4/1749019602253/1.jpg
+2025-10-16 23:10:56,745 - INFO - Found 8 additional images.
+2025-10-16 23:10:56,810 - INFO - Found discounted price: MRP='\u20b9 2799.00', Sale Price='\u20b9 1735.00'
+2025-10-16 23:10:56,895 - INFO - Found sizes: []
+2025-10-16 23:10:56,917 - INFO - Found colors: ['rgb(255, 255, 255)', 'rgb(255, 255, 255)']
+2025-10-16 23:10:56,917 - INFO - Inferred gender as: unisex
+2025-10-16 23:10:56,917 - INFO - Successfully created 0 variant options.
+2025-10-16 23:11:00,796 - INFO - Successfully extracted title: Floral Viscose Shirt
+2025-10-16 23:11:01,151 - INFO - Successfully extracted details: 100% Viscose, Machine wash, Spread collar, Full button placket, Long sleeves with barrel cuffs, Curved hemline, Floral printed pattern, Regular weave, Regular fit, Country Of Origin - India
+2025-10-16 23:11:01,248 - INFO - Successfully extracted category: Home > U.S. Polo Assn. Women > Women > Clothing > Shirts
+2025-10-16 23:11:01,297 - INFO - Successfully extracted brand: U.S. POLO ASSN. WOMEN
+2025-10-16 23:11:01,404 - INFO - Successfully extracted material: 100% Viscose
+2025-10-16 23:11:01,669 - INFO - Set main image link to: https://cdn01.nnnow.com/web-images/thumbnail/styles/7N30H1BX2UF/1719571673842/1.jpg
+2025-10-16 23:11:01,669 - INFO - Found 6 additional images.
+2025-10-16 23:11:01,728 - INFO - Found discounted price: MRP='\u20b9 2399.00', Sale Price='\u20b9 1079.00'
+2025-10-16 23:11:01,809 - INFO - Found sizes: []
+2025-10-16 23:11:01,834 - INFO - Found colors: ['rgb(0, 0, 255)', 'rgb(0, 0, 255)']
+2025-10-16 23:11:01,834 - INFO - Inferred gender as: unisex
+2025-10-16 23:11:01,834 - INFO - Successfully created 0 variant options.
+2025-10-16 23:11:04,676 - INFO - Successfully extracted title: Tonal Jacquard Shirt
+2025-10-16 23:11:04,852 - INFO - Successfully extracted details: 100% Polyester, Hand wash, Notch collar, Full button placket, Short sleeves, Straight hemline, Solid pattern, Plain weave, Slim fit, Country Of Origin - Indonesia
+2025-10-16 23:11:04,938 - INFO - Successfully extracted category: Home > Calvin Klein Jeans > Women > Clothing > Shirts
+2025-10-16 23:11:04,973 - INFO - Successfully extracted brand: CALVIN KLEIN JEANS
+2025-10-16 23:11:05,016 - INFO - Successfully extracted material: 100% Polyester
+2025-10-16 23:11:05,321 - INFO - Set main image link to: https://cdn13.nnnow.com/web-images/thumbnail/styles/FZISNNENDNN/1728993466041/1.jpg
+2025-10-16 23:11:05,321 - INFO - Found 7 additional images.
+2025-10-16 23:11:05,401 - INFO - Found discounted price: MRP='\u20b9 5999.00', Sale Price='\u20b9 3599.00'
+2025-10-16 23:11:05,519 - INFO - Found sizes: []
+2025-10-16 23:11:05,550 - INFO - Found colors: ['rgb(0, 0, 0)', 'rgb(0, 0, 0)']
+2025-10-16 23:11:05,551 - INFO - Inferred gender as: unisex
+2025-10-16 23:11:05,551 - INFO - Successfully created 0 variant options.
